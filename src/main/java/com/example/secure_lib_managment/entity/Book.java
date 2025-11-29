@@ -20,5 +20,5 @@ public class Book {
 
     int availableCopies;
 
-    int userId;
+    Long userId;
 }

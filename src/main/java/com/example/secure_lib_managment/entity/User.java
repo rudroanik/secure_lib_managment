@@ -19,7 +19,8 @@ public class User implements UserDetails {
     Long id;
     String username;
     String password;
-    String role;
+    @Enumerated(EnumType.STRING)
+    Role role;
 
 
     @Override
